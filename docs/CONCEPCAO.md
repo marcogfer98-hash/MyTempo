@@ -4,9 +4,9 @@
 
  O MyTempo é um aplicativo mobile que ajuda o usuário a organizar sua rotina com base no seu tempo livre disponível. 
 
-## 2. Problema indentificado:
+## 2. Problema identificado:
 
- Muitas pessoas tem dificuldade em gerenciar o seu tempo livre e conciliá-lo com as tarefas do dia a dia. Isso pode dificultar a organização de uma rotina equilibrada e produtiva.
+ Muitas pessoas têm dificuldade em gerenciar o seu tempo livre e conciliá-lo com as tarefas do dia a dia. Isso pode dificultar a organização de uma rotina equilibrada e produtiva.
 
 ## 3. Objetivo do projeto:
 
@@ -14,13 +14,13 @@
 
 ## 4. Público-alvo:
 
- Pessoas que tem dificuldade de organizar suas rotina de acordo com o tempo livre disponivel.
+ Pessoas que tem dificuldade de organizar suas rotinas de acordo com o tempo livre disponível.
 
 ## 5. Solução proposta:
 
  O usuário informa seu tempo livre, os dias disponíveis e suas atividades. Com base nessas informações, o MyTempo gera sugestões de organização da rotina. O usuário pode escolher a sugestão que faz mais sentido para sua realidade naquele momento.
 
-## 6. Funcinalidade do MVP:
+## 6. Funcinalidades do MVP:
 
 1. Cadastro de atividades (estudar, ler, praticar exercícios, entre outras).
 2. Definição dos dias e horários disponíveis.
