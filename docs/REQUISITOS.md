@@ -130,7 +130,7 @@ RNF16: A arquitetura do sistema deve permitir futuras modificações e a adiçã
 
 4.1 Regras de Negócio:
 
-RN01: Os períodos de sipinibilidade devem possuir horários válidos, nos quais o horário inicial seja anterios ao horário final. Não será permitido cadastrar períodos que apresentem sobreposição no mesmo dia.
+RN01: Os períodos de disponibilidade devem possuir horários válidos, nos quais o horário inicial seja anterios ao horário final. Não será permitido cadastrar períodos que apresentem sobreposição no mesmo dia.
 
 RN02: As atividades que permitem divisão devem possuir uma duração mínima configurável para seus blocos. O algoritmo deverá respeitar esse limite durante a organização da rotina.
 
